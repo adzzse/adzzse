@@ -21,7 +21,7 @@
     <li>Outside code: webtoons, games, and sleep.</li>
     <li>Side quest: creating interesting bugs.</li>
 <!-- metrics:start -->
-    <li>Public GitHub stats (2026-11-26): 17 repos, 26 owned/contributed repos, 1 stars, 1 followers. Commits: 1,209. Lines of code: 251,275 (393,076++, 141,801--).</li>
+    <li>Public GitHub stats (2026-11-29): 17 repos, 26 owned/contributed repos, 1 stars, 1 followers. Commits: 1,210. Lines of code: 260,825 (403,711++, 142,886--).</li>
     <!-- metrics:end -->
   </ul>
 </details>
