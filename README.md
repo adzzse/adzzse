@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://adzzse.github.io/Adzzse-portfolio/">Portfolio</a> ·
-  <a href="mailto:hoanganhfof@gmail.com">Email</a> ·
+  <a href="mailto:hoanganhfof@gmail.com">Email</a>
 </p>
 
 <details>
