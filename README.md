@@ -6,8 +6,6 @@
 <p align="center">
   <a href="https://adzzse.github.io/Adzzse-portfolio/">Portfolio</a> ·
   <a href="mailto:hoanganhfof@gmail.com">Email</a> ·
-  <a href="https://github.com/adzzse/EvidencePilot_models">EvidencePilot models</a> ·
-  <a href="https://github.com/adzzse/GardenProfitTracker">Garden Profit Tracker</a>
 </p>
 
 <details>
